@@ -258,6 +258,7 @@ def encode_png(c):
 
 
 def main():
+    # Draw at 2x, downsample in encode_png: smooth edges, exact size.
     canvas = Canvas()
     draw(canvas)
     png = encode_png(canvas)
